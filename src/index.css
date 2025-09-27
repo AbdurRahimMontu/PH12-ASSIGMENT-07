@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+.nav-link{
+    @apply bg-green-300 text-black block font-semibold py-1 cursor-pointer;
+}
